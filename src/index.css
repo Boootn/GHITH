@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #14532d;
+  --color-forest-light: #166534;
+  --color-forest-soft: #ecfdf5;
+  --color-navy: #0f172a;
+  --color-navy-muted: #1e293b;
+  --font-arabic: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-latin: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html[lang="ar"] body {
+    font-family: var(--font-arabic);
+  }
+  html[lang="en"] body {
+    font-family: var(--font-latin);
+  }
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sudan Food Security Observatory",
+  "description": "National bilingual digital observatory for collecting, managing, analyzing, and reporting food security and agricultural production data across all 18 states of Sudan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
